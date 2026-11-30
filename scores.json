@@ -37,9 +37,9 @@
           "ledger": "Wall harness: a corner of two walls, dragged, turned and made thicker or thinner\n9504 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
         },
         "joins": {
-          "checks": 1142,
+          "checks": 1162,
           "gaps": 0,
-          "ledger": "Wall harness: a T and a wall continued in line, dragged and made thicker or thinner\n1142 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+          "ledger": "Wall harness: a T and a wall continued in line, dragged and made thicker or thinner\n1162 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
         },
         "rooms": {
           "checks": 1242,
@@ -59,7 +59,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 13.19985799999995
+        "ms": 8.189968000002409
       },
       "long": {
         "checks": 34510,
@@ -67,6 +67,83 @@
         "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n34510 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n5963 edits taken, 3037 refused\n"
       },
       "lines": 2328
+    },
+    {
+      "name": "connections",
+      "title": "Candidate A: connections as their own records, not notes on wall ends",
+      "about": {
+        "changes": "How walls connect is a list on the floor: each connection is stored once and names every wall end it ties. A wall stores only its line, thickness and material. Nothing else changes: walls still stand on each other’s faces, and where a wall ends is still worked out.",
+        "passes": [
+          "drop connections that no longer hold",
+          "keep an end that nothing holds any more where it stood",
+          "make a corner of a wall let go level with the end of another",
+          "say each seam for what it is: parts, a thinner wall on an end face, a mitre"
+        ],
+        "hidden": [
+          "two points of the wall’s line, which need not be where the wall ends",
+          "which face the line is on (left, right or the axis)"
+        ],
+        "files": [
+          "models/connections/core/plan/along.ts",
+          "models/connections/core/plan/body.ts",
+          "models/connections/core/plan/connections.ts",
+          "models/connections/core/plan/edit.ts",
+          "models/connections/core/plan/ends.ts",
+          "models/connections/core/plan/floorCheck.ts",
+          "models/connections/core/plan/joinRead.ts",
+          "models/connections/core/plan/joins.ts",
+          "models/connections/core/plan/naming.ts",
+          "models/connections/core/plan/splitJoin.ts"
+        ]
+      },
+      "runs": {
+        "corners": {
+          "checks": 9504,
+          "gaps": 0,
+          "ledger": "Wall harness: a corner of two walls, dragged, turned and made thicker or thinner\n9504 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "joins": {
+          "checks": 1162,
+          "gaps": 0,
+          "ledger": "Wall harness: a T and a wall continued in line, dragged and made thicker or thinner\n1162 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "rooms": {
+          "checks": 1242,
+          "gaps": 0,
+          "ledger": "Wall harness: rooms drawn wall by wall, then each wall dragged and made thicker\n1242 checks, 0 gaps\n\ndrawn as dragged: holds\n  Each wall runs within 1° of the way it was dragged, or half an angle step, or the turn that closing on a corner within the snap distance takes.\n\nmakes a room: holds\n  The walls drawn round a room enclose one room; the plan is sound and nothing in it creeps.\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "parts": {
+          "checks": 828,
+          "gaps": 0,
+          "ledger": "Wall harness: at a corner of two walls, each wall split and joined back, and joined with a wall that continues it\n828 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  The walls cover what they covered: none is lost, cut short or run on.\n\nwindows stay: holds\n  Every window is where it was on the plan.\n\nthere and back: holds\n  Joined back, a wall split in two is the wall it was, outline for outline.\n"
+        },
+        "walks": {
+          "checks": 1853,
+          "gaps": 0,
+          "ledger": "Wall harness: 8 walks of 10 edits picked at random from each plan\n1853 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n323 edits taken, 157 refused\n"
+        }
+      },
+      "speed": {
+        "walls": 196,
+        "ms": 9.39252999999735
+      },
+      "long": {
+        "checks": 34510,
+        "gaps": 0,
+        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n34510 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n5963 edits taken, 3037 refused\n"
+      },
+      "comparison": {
+        "walks": 900,
+        "counts": {
+          "same": 900,
+          "taken, now refused": 0,
+          "refused, now taken": 0,
+          "refused both ways, for another reason": 0,
+          "parted earlier": 0
+        },
+        "examples": []
+      },
+      "lines": 2432
     }
   ]
 }

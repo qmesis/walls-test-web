@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Walls playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/walls-test-web/assets/index-DYLh-kcA.js"></script>
+    <link rel="stylesheet" crossorigin href="/walls-test-web/assets/index-DvuBlxGK.css">
+  </head>
+  <body>
+    <header class="top">
+      <h1>Walls playground</h1>
+      <nav aria-label="Views">
+        <a href="#try" id="nav-try">Try it</a>
+        <a href="#scores" id="nav-scores">Scores</a>
+      </nav>
+    </header>
+
+    <main id="view-try">
+      <div class="bar" role="toolbar" aria-label="Tools">
+        <div class="group" id="tools"></div>
+        <label class="field"
+          >New wall
+          <select id="new-thickness">
+            <option value="100">100 mm</option>
+            <option value="200" selected>200 mm</option>
+            <option value="300">300 mm</option>
+          </select>
+        </label>
+        <div class="group">
+          <button type="button" id="undo">Undo</button>
+          <button type="button" id="delete">Delete</button>
+          <button type="button" id="join">Join</button>
+        </div>
+        <label class="field"
+          >Start from
+          <select id="start"></select>
+        </label>
+        <button type="button" id="fit">Fit</button>
+      </div>
+      <div class="models" id="models" role="tablist" aria-label="Wall model shown"></div>
+      <div class="work">
+        <div class="stage">
+          <canvas id="plan" tabindex="0" aria-label="The plan"></canvas>
+          <div class="menu" id="corner-menu" hidden></div>
+          <p class="status" id="status" aria-live="polite"></p>
+        </div>
+        <aside class="side">
+          <section>
+            <h2>Selection</h2>
+            <div id="selection"></div>
+          </section>
+          <section class="grow">
+            <h2>Edits</h2>
+            <p class="muted" id="log-note"></p>
+            <ol id="log"></ol>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <main id="view-scores" hidden>
+      <div id="scores"></div>
+    </main>
+
+  </body>
+</html>

@@ -51,6 +51,11 @@
           "gaps": 0,
           "ledger": "Wall harness: at a corner of two walls, each wall split and joined back, and joined with a wall that continues it\n831 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  The walls cover what they covered: none is lost, cut short or run on.\n\nwindows stay: holds\n  Every window is where it was on the plan.\n\nthere and back: holds\n  Joined back, a wall split in two is the wall it was, outline for outline.\n"
         },
+        "lines": {
+          "checks": 1251,
+          "gaps": 46,
+          "ledger": "Wall harness: walls said by their lines, as an assistant says them, and plans read as lines and said again\n1251 checks, 46 gaps\n\ncan be said: 42 gaps\n  A wall whose line ends in the open, or on the lines of other walls, is taken as it is said.\n  - a rectangle, 200/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 200/100 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 200/100 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 200/100 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 200/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 200/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 200/100 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 200/100 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 200/100 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 200/100 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 200/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, 300/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 300/100 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 300/100 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 300/100 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 300/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 300/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 300/100 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 300/100 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 300/100 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 300/100 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 300/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, 200/200 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 200/200 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 200/200 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 200/200 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 200/200 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 200/200 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 200/200 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 200/200 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 200/200 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 200/200 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 200/200 mm, line 2: refused (wallOverlap)\n\nlines join: holds\n  Walls whose lines meet at a point are joined there: their outlines touch, each other or a wall between them whose line runs through the point.\n\nlines make rooms: holds\n  Lines that close contours enclose as many rooms as there are contours; the plan is sound and nothing in it creeps.\n\nread as said: holds\n  A wall read back as a line is the line it was said by.\n\nany order: holds\n  The same lines said in another order enclose the same rooms.\n\nstays sound: holds\n  A line that is taken leaves a valid plan; a line refused changes nothing.\n\nnothing creeps: holds\n  After a line is said, a wall dragged nowhere leaves the plan as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the line was said.\n\nsaid as read: 4 gaps\n  A plan read as lines and said again, wall by wall, on an empty plan is taken whole: walls that touched are joined, to each other or to a wall that touches both, and the rooms enclose as much.\n  - a room with a slanted wall: wall 2 of 4 is refused (wallOverlap)\n  - the demo of corner types: wall 6 of 26 is refused (wallOverlap)\n  - the demo of three walls: wall 19 of 32 is refused (wallOverlap)\n  - the reference project: wall 6 of 33 is refused (wallOverlap)\n243 random lines taken, 237 refused\n"
+        },
         "walks": {
           "checks": 2040,
           "gaps": 46,
@@ -59,7 +64,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 4.5045179999979155
+        "ms": 6.280041000001802
       },
       "long": {
         "checks": 37648,
@@ -117,6 +122,11 @@
           "gaps": 0,
           "ledger": "Wall harness: at a corner of two walls, each wall split and joined back, and joined with a wall that continues it\n831 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  The walls cover what they covered: none is lost, cut short or run on.\n\nwindows stay: holds\n  Every window is where it was on the plan.\n\nthere and back: holds\n  Joined back, a wall split in two is the wall it was, outline for outline.\n"
         },
+        "lines": {
+          "checks": 1251,
+          "gaps": 46,
+          "ledger": "Wall harness: walls said by their lines, as an assistant says them, and plans read as lines and said again\n1251 checks, 46 gaps\n\ncan be said: 42 gaps\n  A wall whose line ends in the open, or on the lines of other walls, is taken as it is said.\n  - a rectangle, 200/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 200/100 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 200/100 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 200/100 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 200/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 200/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 200/100 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 200/100 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 200/100 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 200/100 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 200/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, 300/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 300/100 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 300/100 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 300/100 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 300/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 300/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 300/100 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 300/100 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 300/100 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 300/100 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 300/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, 200/200 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 200/200 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 200/200 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 200/200 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 200/200 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 200/200 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 200/200 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 200/200 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 200/200 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 200/200 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 200/200 mm, line 2: refused (wallOverlap)\n\nlines join: holds\n  Walls whose lines meet at a point are joined there: their outlines touch, each other or a wall between them whose line runs through the point.\n\nlines make rooms: holds\n  Lines that close contours enclose as many rooms as there are contours; the plan is sound and nothing in it creeps.\n\nread as said: holds\n  A wall read back as a line is the line it was said by.\n\nany order: holds\n  The same lines said in another order enclose the same rooms.\n\nstays sound: holds\n  A line that is taken leaves a valid plan; a line refused changes nothing.\n\nnothing creeps: holds\n  After a line is said, a wall dragged nowhere leaves the plan as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the line was said.\n\nsaid as read: 4 gaps\n  A plan read as lines and said again, wall by wall, on an empty plan is taken whole: walls that touched are joined, to each other or to a wall that touches both, and the rooms enclose as much.\n  - a room with a slanted wall: wall 2 of 4 is refused (wallOverlap)\n  - the demo of corner types: wall 6 of 26 is refused (wallOverlap)\n  - the demo of three walls: wall 19 of 32 is refused (wallOverlap)\n  - the reference project: wall 6 of 33 is refused (wallOverlap)\n243 random lines taken, 237 refused\n"
+        },
         "walks": {
           "checks": 2040,
           "gaps": 41,
@@ -125,7 +135,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 4.857428000002983
+        "ms": 6.18695000000298
       },
       "long": {
         "checks": 37648,
@@ -194,6 +204,11 @@
           "gaps": 0,
           "ledger": "Wall harness: at a corner of two walls, each wall split and joined back, and joined with a wall that continues it\n831 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  The walls cover what they covered: none is lost, cut short or run on.\n\nwindows stay: holds\n  Every window is where it was on the plan.\n\nthere and back: holds\n  Joined back, a wall split in two is the wall it was, outline for outline.\n"
         },
+        "lines": {
+          "checks": 1251,
+          "gaps": 46,
+          "ledger": "Wall harness: walls said by their lines, as an assistant says them, and plans read as lines and said again\n1251 checks, 46 gaps\n\ncan be said: 42 gaps\n  A wall whose line ends in the open, or on the lines of other walls, is taken as it is said.\n  - a rectangle, 200/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 200/100 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 200/100 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 200/100 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 200/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 200/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 200/100 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 200/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 200/100 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 200/100 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 200/100 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 200/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, 300/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 300/100 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 300/100 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 300/100 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 300/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 300/100 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 300/100 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 300/100 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 300/100 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 300/100 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 300/100 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 300/100 mm, line 2: refused (wallOverlap)\n  - a rectangle, 200/200 mm, line 2: refused (wallOverlap)\n  - a rectangle, each wall said toward the first corner, 200/200 mm, line 2: refused (wallOverlap)\n  - a room with one slanted wall, 200/200 mm, line 2: refused (wallOverlap)\n  - a room with two slanted walls, 200/200 mm, line 2: refused (wallOverlap)\n  - an L-shaped room, 200/200 mm, line 2: refused (wallOverlap)\n  - a room divided by a partition, 200/200 mm, line 2: refused (wallOverlap)\n  - a room divided by a slanted partition, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition that ends on a partition, 200/200 mm, line 2: refused (wallOverlap)\n  - two partitions that meet a wall at one point, one from each side, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition said across another in one line, 200/200 mm, line 2: refused (wallOverlap)\n  - a partition said across another and past the free end of a third in one line, 200/200 mm, line 2: refused (wallOverlap)\n  - a wall said in two halves, 200/200 mm, line 3: refused (wallOverlap)\n  - a thinner wall that goes on from a thicker one, 200/200 mm, line 3: refused (wallOverlap)\n  - two rooms side by side with a wall between them, 200/200 mm, line 2: refused (wallOverlap)\n\nlines join: holds\n  Walls whose lines meet at a point are joined there: their outlines touch, each other or a wall between them whose line runs through the point.\n\nlines make rooms: holds\n  Lines that close contours enclose as many rooms as there are contours; the plan is sound and nothing in it creeps.\n\nread as said: holds\n  A wall read back as a line is the line it was said by.\n\nany order: holds\n  The same lines said in another order enclose the same rooms.\n\nstays sound: holds\n  A line that is taken leaves a valid plan; a line refused changes nothing.\n\nnothing creeps: holds\n  After a line is said, a wall dragged nowhere leaves the plan as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the line was said.\n\nsaid as read: 4 gaps\n  A plan read as lines and said again, wall by wall, on an empty plan is taken whole: walls that touched are joined, to each other or to a wall that touches both, and the rooms enclose as much.\n  - a room with a slanted wall: wall 2 of 4 is refused (wallOverlap)\n  - the demo of corner types: wall 6 of 26 is refused (wallOverlap)\n  - the demo of three walls: wall 19 of 32 is refused (wallOverlap)\n  - the reference project: wall 6 of 33 is refused (wallOverlap)\n243 random lines taken, 237 refused\n"
+        },
         "walks": {
           "checks": 2033,
           "gaps": 0,
@@ -202,7 +217,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 5.177513000002364
+        "ms": 5.936656000005314
       },
       "long": {
         "checks": 37660,
@@ -414,6 +429,187 @@
         ]
       },
       "lines": 2537
+    },
+    {
+      "name": "contour",
+      "title": "Lines that meet at nodes; a wall said by its line",
+      "about": {
+        "changes": "Started from the axis model. A wall is read as a line from node to node, where its axis meets the axes of the walls it is joined to, so the lines of joined walls end on each other; its handles and its length are there. A wall may be said by its line alone: where the line ends on another wall’s line the two are joined, and how their bodies meet is worked out. Nothing new is stored.",
+        "passes": [
+          "drop joins that no longer hold",
+          "keep an end that nothing holds any more where it stood",
+          "make a corner of a wall let go level with the end of another",
+          "say each seam for what it is: parts, a thinner wall on an end face, a mitre"
+        ],
+        "hidden": [
+          "two points of the wall’s axis, which need not be where the wall ends",
+          "a join on each end, written on one end or on both by its kind"
+        ],
+        "files": [
+          "models/contour/core/plan/along.ts",
+          "models/contour/core/plan/axis.ts",
+          "models/contour/core/plan/body.ts",
+          "models/contour/core/plan/edit.ts",
+          "models/contour/core/plan/ends.ts",
+          "models/contour/core/plan/floorCheck.ts",
+          "models/contour/core/plan/joinRead.ts",
+          "models/contour/core/plan/joins.ts",
+          "models/contour/core/plan/naming.ts",
+          "models/contour/core/plan/nodes.ts",
+          "models/contour/core/plan/sides.ts",
+          "models/contour/core/plan/splitJoin.ts"
+        ]
+      },
+      "runs": {
+        "corners": {
+          "checks": 10692,
+          "gaps": 0,
+          "ledger": "Wall harness: a corner of two walls, dragged, turned and made thicker or thinner\n10692 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "joins": {
+          "checks": 1369,
+          "gaps": 1,
+          "ledger": "Wall harness: a T and a wall continued in line, dragged and made thicker or thinner\n1369 checks, 1 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: 1 gaps\n  The opposite edit is taken and puts every outline back where it was.\n  - a thinner wall flush with one face, 200/100 mm, B made as thick as A: the way back ends 50 mm off\n"
+        },
+        "rooms": {
+          "checks": 1742,
+          "gaps": 0,
+          "ledger": "Wall harness: rooms drawn wall by wall, then each wall dragged and made thicker; the walls of a real plan made thicker\n1742 checks, 0 gaps\n\ndrawn as dragged: holds\n  Each wall runs within 1° of the way it was dragged, or half an angle step, or the turn that closing on a corner within the snap distance takes.\n\nmakes a room: holds\n  The walls drawn round a room enclose one room; the plan is sound and nothing in it creeps.\n\ndivides a room: holds\n  A partition drawn across a room makes two rooms of it; the plan is sound and nothing in it creeps.\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "parts": {
+          "checks": 831,
+          "gaps": 0,
+          "ledger": "Wall harness: at a corner of two walls, each wall split and joined back, and joined with a wall that continues it\n831 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  The walls cover what they covered: none is lost, cut short or run on.\n\nwindows stay: holds\n  Every window is where it was on the plan.\n\nthere and back: holds\n  Joined back, a wall split in two is the wall it was, outline for outline.\n"
+        },
+        "lines": {
+          "checks": 1662,
+          "gaps": 0,
+          "ledger": "Wall harness: walls said by their lines, as an assistant says them, and plans read as lines and said again\n1662 checks, 0 gaps\n\ncan be said: holds\n  A wall whose line ends in the open, or on the lines of other walls, is taken as it is said.\n\nlines join: holds\n  Walls whose lines meet at a point are joined there: their outlines touch, each other or a wall between them whose line runs through the point.\n\nlines make rooms: holds\n  Lines that close contours enclose as many rooms as there are contours; the plan is sound and nothing in it creeps.\n\nread as said: holds\n  A wall read back as a line is the line it was said by.\n\nany order: holds\n  The same lines said in another order enclose the same rooms.\n\nstays sound: holds\n  A line that is taken leaves a valid plan; a line refused changes nothing.\n\nnothing creeps: holds\n  After a line is said, a wall dragged nowhere leaves the plan as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the line was said.\n\nsaid as read: holds\n  A plan read as lines and said again, wall by wall, on an empty plan is taken whole: walls that touched are joined, to each other or to a wall that touches both, and the rooms enclose as much.\n366 random lines taken, 114 refused\n"
+        },
+        "walks": {
+          "checks": 2038,
+          "gaps": 0,
+          "ledger": "Wall harness: 8 walks of 10 edits picked at random from each plan\n2038 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n322 edits taken, 158 refused\n"
+        }
+      },
+      "speed": {
+        "walls": 196,
+        "ms": 5.9005810000235215
+      },
+      "long": {
+        "checks": 37626,
+        "gaps": 0,
+        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n37626 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n5931 edits taken, 3069 refused\n"
+      },
+      "comparison": {
+        "walks": 900,
+        "counts": {
+          "same": 17,
+          "taken, now refused": 1,
+          "refused, now taken": 2,
+          "refused both ways, for another reason": 5,
+          "parted earlier": 875
+        },
+        "examples": [
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 1 | edit 1 | the end of w3 dragged to (-660, 3620)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 2 | edit 1 | w1 split 1610 mm from its start",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 3 | edit 1 | a 200 mm wall drawn from (3800, 2960) to (1700, 440)",
+            "before": "taken",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 4 | edit 3 | the start of w3 dragged to (5400, 2620)",
+            "before": "wallOverlap",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 5 | edit 2 | a 100 mm wall drawn from (4070, 40) to (3900, 3070)",
+            "before": "wallOverlap",
+            "after": "wallTooShort"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 6 | edit 2 | the start of w2 dragged to (1550, 2450)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 7 | edit 3 | a 200 mm wall drawn from (3300, 2070) to (1490, 1860)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 8 | edit 1 | the start of w2 dragged to (1570, -80)",
+            "before": "taken",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the demo of three walls | walk 54 | edit 1 | the start of demo-wall-93 dragged to (25600, -110)",
+            "before": "wallJoinMissed",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the demo of three walls | walk 75 | edit 5 | the start of demo-wall-92 dragged to (18450, -110)",
+            "before": "wallPastEnd",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused, now taken",
+            "edit": "the reference project | walk 82 | edit 1 | wall_5RfVvZQxcBfmHA4c made 150 mm thick",
+            "before": "hostedFit",
+            "after": "taken"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 83 | edit 1 | wall_602I0PNvyzJ5aumu deleted",
+            "before": "wallJoinMissed",
+            "after": "wallPastEnd"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 100 | edit 1 | wall_602I0PNvyzJ5aumu deleted",
+            "before": "wallJoinMissed",
+            "after": "wallPastEnd"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 102 | edit 1 | the end of wall_Z32cq79CLJwNAUNs dragged to (460, 4130)",
+            "before": "wallJoinMissed",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "taken, now refused",
+            "edit": "the reference project | walk 110 | edit 1 | wall_pyHhwgxPBVQ30ruT split 110 mm from its start",
+            "before": "taken",
+            "after": "wallSplitTooShort"
+          },
+          {
+            "verdict": "refused, now taken",
+            "edit": "the reference project | walk 111 | edit 2 | wall_5RfVvZQxcBfmHA4c made 80 mm thick",
+            "before": "hostedFit",
+            "after": "taken"
+          }
+        ]
+      },
+      "lines": 3029
     }
   ]
 }

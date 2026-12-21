@@ -64,7 +64,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.018232999998872
+        "ms": 5.971429000001081
       },
       "long": {
         "checks": 37648,
@@ -135,7 +135,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 5.679952999998932
+        "ms": 6.052865000005113
       },
       "long": {
         "checks": 37648,
@@ -217,7 +217,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 5.8356670000066515
+        "ms": 5.877711000008276
       },
       "long": {
         "checks": 37660,
@@ -494,7 +494,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 5.774453999998514
+        "ms": 5.806730000011157
       },
       "long": {
         "checks": 37625,
@@ -603,7 +603,7 @@
           }
         ]
       },
-      "lines": 3234
+      "lines": 3255
     },
     {
       "name": "faces",
@@ -671,7 +671,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 5.475574999989476
+        "ms": 5.78926600003615
       },
       "long": {
         "checks": 37625,
@@ -780,13 +780,13 @@
           }
         ]
       },
-      "lines": 3633
+      "lines": 3654
     },
     {
       "name": "polygons",
       "title": "Walls stored as four-corner footprints",
       "about": {
-        "changes": "Stores physical wall corners with hosted openings. Axes and both widths come from the end cuts. Ordinary gestures use temporary constant-width guides. Separate profile tests cover tapered walls.",
+        "changes": "Stores physical wall corners with hosted openings. Axes and both widths come from the end cuts. New walls snap to the sloping faces of tapered walls.",
         "hidden": [
           "The order of the four footprint corners",
           "End joins and two along-wall distances for gesture and opening measurements"
@@ -851,7 +851,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 7.502883000008296
+        "ms": 7.57324899995001
       },
       "long": {
         "checks": 37625,
@@ -960,13 +960,13 @@
           }
         ]
       },
-      "lines": 4100
+      "lines": 4126
     },
     {
       "name": "subdivision",
       "title": "Shared boundaries between rooms, material and openings",
       "about": {
-        "changes": "One vertex table serves the room, wall, threshold and window cells. Wall tags group the cells for selection. Ordinary gestures use temporary constant-width guides. Separate profile tests cover tapered walls.",
+        "changes": "One vertex table serves the room, wall, threshold and window cells. Wall tags group the cells for selection. T junctions share vertices along the sloping faces of tapered walls.",
         "hidden": [
           "Vertex indices and the cells belonging to each wall",
           "End joins and two along-wall distances for gesture and opening measurements"
@@ -1032,7 +1032,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 10.924585999979172
+        "ms": 11.372408000053838
       },
       "long": {
         "checks": 37625,
@@ -1141,7 +1141,7 @@
           }
         ]
       },
-      "lines": 4314
+      "lines": 4340
     }
   ]
 }

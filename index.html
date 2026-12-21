@@ -10,8 +10,8 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/walls-test-web/assets/index-BD90ksu-.js"></script>
-    <link rel="stylesheet" crossorigin href="/walls-test-web/assets/index-DBNpY0rv.css">
+    <script type="module" crossorigin src="/walls-test-web/assets/index-BK4N_scd.js"></script>
+    <link rel="stylesheet" crossorigin href="/walls-test-web/assets/index-CGGcYbHD.css">
   </head>
   <body>
     <header class="top">
@@ -48,7 +48,9 @@
         <label
           class="field check"
           title="The line each model keeps a wall on, from where the wall starts (dot) to where it ends (arrow). A cross marks a stored point of the line that is not at an end."
-          ><input type="checkbox" id="lines" checked /> Reference lines</label
+          ><input type="checkbox" id="lines" checked /><span id="geometry-label"
+            >Reference lines</span
+          ></label
         >
       </div>
       <div class="models" id="models" role="tablist" aria-label="Wall model shown"></div>
@@ -93,6 +95,10 @@
           </section>
           <section id="selection-panel">
             <h2>Selection</h2>
+            <div id="physical-info" hidden>
+              <p id="geometry-key"></p>
+              <button type="button" id="try-profile">Try an angled doorway</button>
+            </div>
             <div id="selection"></div>
           </section>
           <section class="grow">

@@ -64,7 +64,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.056859000000259
+        "ms": 6.018232999998872
       },
       "long": {
         "checks": 37648,
@@ -135,7 +135,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.357406000010087
+        "ms": 5.679952999998932
       },
       "long": {
         "checks": 37648,
@@ -217,7 +217,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.233207000012044
+        "ms": 5.8356670000066515
       },
       "long": {
         "checks": 37660,
@@ -494,7 +494,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.469892999972217
+        "ms": 5.774453999998514
       },
       "long": {
         "checks": 37625,
@@ -671,7 +671,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.010729999979958
+        "ms": 5.475574999989476
       },
       "long": {
         "checks": 37625,
@@ -781,6 +781,367 @@
         ]
       },
       "lines": 3633
+    },
+    {
+      "name": "polygons",
+      "title": "Walls stored as four-corner footprints",
+      "about": {
+        "changes": "Stores physical wall corners with hosted openings. Axes and both widths come from the end cuts. Ordinary gestures use temporary constant-width guides. Separate profile tests cover tapered walls.",
+        "hidden": [
+          "The order of the four footprint corners",
+          "End joins and two along-wall distances for gesture and opening measurements"
+        ],
+        "passes": [
+          "drop joins that no longer hold",
+          "keep an end that nothing holds any more where it stood",
+          "make a corner of a wall let go level with the end of another",
+          "say each seam for what it is: parts, a thinner wall on an end face, a mitre",
+          "Capture physical end cuts and rebuild the native geometry"
+        ],
+        "files": [
+          "models/contour/core/plan/along.ts",
+          "models/contour/core/plan/axis.ts",
+          "models/contour/core/plan/body.ts",
+          "models/contour/core/plan/edit.ts",
+          "models/contour/core/plan/ends.ts",
+          "models/contour/core/plan/floorCheck.ts",
+          "models/contour/core/plan/joinRead.ts",
+          "models/contour/core/plan/joins.ts",
+          "models/contour/core/plan/naming.ts",
+          "models/contour/core/plan/nodes.ts",
+          "models/contour/core/plan/sides.ts",
+          "models/contour/core/plan/splitJoin.ts",
+          "models/contour/core/plan/rooms.ts",
+          "models/physical/geometry.ts",
+          "models/physical/bench.ts",
+          "models/polygons/bench.ts"
+        ]
+      },
+      "runs": {
+        "corners": {
+          "checks": 10692,
+          "gaps": 0,
+          "ledger": "Wall harness: a corner of two walls, dragged, turned and made thicker or thinner\n10692 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "joins": {
+          "checks": 1369,
+          "gaps": 1,
+          "ledger": "Wall harness: a T and a wall continued in line, dragged and made thicker or thinner\n1369 checks, 1 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: 1 gaps\n  The opposite edit is taken and puts every outline back where it was.\n  - a thinner wall flush with one face, 200/100 mm, B made as thick as A: the way back ends 50 mm off\n"
+        },
+        "rooms": {
+          "checks": 1742,
+          "gaps": 0,
+          "ledger": "Wall harness: rooms drawn wall by wall, then each wall dragged and made thicker; the walls of a real plan made thicker\n1742 checks, 0 gaps\n\ndrawn as dragged: holds\n  Each wall runs within 1° of the way it was dragged, or half an angle step, or the turn that closing on a corner within the snap distance takes.\n\nmakes a room: holds\n  The walls drawn round a room enclose one room; the plan is sound and nothing in it creeps.\n\ndivides a room: holds\n  A partition drawn across a room makes two rooms of it; the plan is sound and nothing in it creeps.\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "parts": {
+          "checks": 831,
+          "gaps": 0,
+          "ledger": "Wall harness: at a corner of two walls, each wall split and joined back, and joined with a wall that continues it\n831 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  The walls cover what they covered: none is lost, cut short or run on.\n\nwindows stay: holds\n  Every window is where it was on the plan.\n\nthere and back: holds\n  Joined back, a wall split in two is the wall it was, outline for outline.\n"
+        },
+        "lines": {
+          "checks": 6889,
+          "gaps": 5,
+          "ledger": "Wall harness: walls said by their lines, as an assistant says them, and plans read as lines and said again\n6889 checks, 5 gaps\n\ncan be said: holds\n  A wall whose line ends in the open, or on the lines of other walls, is taken as it is said.\n\nlines join: holds\n  Walls whose lines meet at a point are joined there: their outlines touch, each other or a wall between them whose line runs through the point.\n\nlines make rooms: holds\n  Lines that close contours enclose as many rooms as there are contours; the plan is sound and nothing in it creeps.\n\nread as said: holds\n  A wall read back as a line is the line it was said by.\n\nother lines stay: holds\n  A line that is said leaves the lines of the walls that were there as they were: a wall read before is the same line after. One thing excepted: a free end that lies inside the new wall, off its line, goes on or back along itself to end on that line.\n\nnear is at: holds\n  A line said to end beside the open end of another wall’s line, where its wall would cover that end, ends at it. With its other end in the open it runs the way it was said: that end stays, or goes as far as this one did.\n\nflush is kept: holds\n  A thinner wall said on from the end of a thicker one, in line with it, its face up to half its own thickness past that wall’s face, is taken and stands flush with that face: its line is half the difference of the two thicknesses off that wall’s.\n\nany order: 5 gaps\n  The same lines said in another order are taken and enclose the same rooms.\n  - the demo of three walls, said again in order 5: the line from (14100, -100) to (14100, 2200), said 28 of 32, is refused (wallJoinMissed)\n  - the demo of three walls, said again in order 8: the line from (100, 6141.422) to (2038.478, 4202.944), said 12 of 32, is refused (wallPastEnd)\n  - the demo of three walls, said again in order 9: the line from (28100, 6000) to (28100, 8200), said 20 of 32, is refused (wallOverlap)\n  - the demo of three walls, said again in order 10: the line from (100, 6141.422) to (2038.478, 4202.944), said 25 of 32, is refused (wallPastEnd)\n  - the reference project, said again in order 11: the line from (8680, 9515) to (4010, 9515), said 27 of 33, is refused (wallOverlap)\n\none contour: holds\n  The lines of joined walls are one contour: the end of a wall that is joined to another is on that wall’s line, or a link no longer than half the thickest wall ties it there.\n\nstays sound: holds\n  A line that is taken leaves a valid plan; a line refused changes nothing.\n\nnothing creeps: holds\n  After a line is said, a wall dragged nowhere leaves the plan as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the line was said.\n\nsaid as read: holds\n  A plan read as lines and said again, wall by wall, on an empty plan is taken whole: walls that touched are joined, to each other or to a wall that touches both, and the rooms enclose as much.\n722 random lines taken, 238 refused\n"
+        },
+        "walks": {
+          "checks": 2041,
+          "gaps": 0,
+          "ledger": "Wall harness: 8 walks of 10 edits picked at random from each plan\n2041 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n324 edits taken, 156 refused\n"
+        }
+      },
+      "speed": {
+        "walls": 196,
+        "ms": 7.502883000008296
+      },
+      "long": {
+        "checks": 37625,
+        "gaps": 0,
+        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n37625 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n5930 edits taken, 3070 refused\n"
+      },
+      "comparison": {
+        "walks": 900,
+        "counts": {
+          "same": 16,
+          "taken, now refused": 1,
+          "refused, now taken": 1,
+          "refused both ways, for another reason": 5,
+          "parted earlier": 877
+        },
+        "examples": [
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 1 | edit 1 | the end of w3 dragged to (-660, 3620)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 2 | edit 1 | w1 split 1610 mm from its start",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 3 | edit 1 | a 200 mm wall drawn from (3800, 2960) to (1700, 440)",
+            "before": "taken",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 4 | edit 3 | the start of w3 dragged to (5400, 2620)",
+            "before": "wallOverlap",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 5 | edit 2 | a 100 mm wall drawn from (4070, 40) to (3900, 3070)",
+            "before": "wallOverlap",
+            "after": "wallTooShort"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 6 | edit 2 | the start of w2 dragged to (1550, 2450)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 7 | edit 3 | a 200 mm wall drawn from (3300, 2070) to (1490, 1860)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 8 | edit 1 | the start of w2 dragged to (1570, -80)",
+            "before": "taken",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the demo of three walls | walk 54 | edit 1 | the start of demo-wall-93 dragged to (25600, -110)",
+            "before": "wallJoinMissed",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the demo of three walls | walk 75 | edit 5 | the start of demo-wall-92 dragged to (18450, -110)",
+            "before": "wallPastEnd",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused, now taken",
+            "edit": "the reference project | walk 82 | edit 1 | wall_5RfVvZQxcBfmHA4c made 150 mm thick",
+            "before": "hostedFit",
+            "after": "taken"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 83 | edit 1 | wall_602I0PNvyzJ5aumu deleted",
+            "before": "wallJoinMissed",
+            "after": "wallPastEnd"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 100 | edit 1 | wall_602I0PNvyzJ5aumu deleted",
+            "before": "wallJoinMissed",
+            "after": "wallPastEnd"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 102 | edit 1 | the end of wall_Z32cq79CLJwNAUNs dragged to (460, 4130)",
+            "before": "wallJoinMissed",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "taken, now refused",
+            "edit": "the reference project | walk 110 | edit 1 | wall_pyHhwgxPBVQ30ruT split 110 mm from its start",
+            "before": "taken",
+            "after": "wallSplitTooShort"
+          }
+        ]
+      },
+      "lines": 4100
+    },
+    {
+      "name": "subdivision",
+      "title": "Shared boundaries between rooms, material and openings",
+      "about": {
+        "changes": "One vertex table serves the room, wall, threshold and window cells. Wall tags group the cells for selection. Ordinary gestures use temporary constant-width guides. Separate profile tests cover tapered walls.",
+        "hidden": [
+          "Vertex indices and the cells belonging to each wall",
+          "End joins and two along-wall distances for gesture and opening measurements"
+        ],
+        "passes": [
+          "drop joins that no longer hold",
+          "keep an end that nothing holds any more where it stood",
+          "make a corner of a wall let go level with the end of another",
+          "say each seam for what it is: parts, a thinner wall on an end face, a mitre",
+          "Capture physical end cuts and rebuild the native geometry"
+        ],
+        "files": [
+          "models/contour/core/plan/along.ts",
+          "models/contour/core/plan/axis.ts",
+          "models/contour/core/plan/body.ts",
+          "models/contour/core/plan/edit.ts",
+          "models/contour/core/plan/ends.ts",
+          "models/contour/core/plan/floorCheck.ts",
+          "models/contour/core/plan/joinRead.ts",
+          "models/contour/core/plan/joins.ts",
+          "models/contour/core/plan/naming.ts",
+          "models/contour/core/plan/nodes.ts",
+          "models/contour/core/plan/sides.ts",
+          "models/contour/core/plan/splitJoin.ts",
+          "models/contour/core/plan/rooms.ts",
+          "models/physical/geometry.ts",
+          "models/physical/bench.ts",
+          "models/subdivision/mesh.ts",
+          "models/subdivision/bench.ts"
+        ]
+      },
+      "runs": {
+        "corners": {
+          "checks": 10692,
+          "gaps": 0,
+          "ledger": "Wall harness: a corner of two walls, dragged, turned and made thicker or thinner\n10692 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "joins": {
+          "checks": 1369,
+          "gaps": 1,
+          "ledger": "Wall harness: a T and a wall continued in line, dragged and made thicker or thinner\n1369 checks, 1 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: 1 gaps\n  The opposite edit is taken and puts every outline back where it was.\n  - a thinner wall flush with one face, 200/100 mm, B made as thick as A: the way back ends 50 mm off\n"
+        },
+        "rooms": {
+          "checks": 1742,
+          "gaps": 0,
+          "ledger": "Wall harness: rooms drawn wall by wall, then each wall dragged and made thicker; the walls of a real plan made thicker\n1742 checks, 0 gaps\n\ndrawn as dragged: holds\n  Each wall runs within 1° of the way it was dragged, or half an angle step, or the turn that closing on a corner within the snap distance takes.\n\nmakes a room: holds\n  The walls drawn round a room enclose one room; the plan is sound and nothing in it creeps.\n\ndivides a room: holds\n  A partition drawn across a room makes two rooms of it; the plan is sound and nothing in it creeps.\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\ncorner kept: holds\n  Two walls that met at a corner still do, the same way, the same wall running through.\n\nwalls stay joined: holds\n  Walls whose outlines touched still touch.\n\nroom kept: holds\n  The walls enclose as many rooms as before.\n\nhandle stays at corner: holds\n  Each end handle at a corner is as far from it as it was.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\nthere and back: holds\n  The opposite edit is taken and puts every outline back where it was.\n"
+        },
+        "parts": {
+          "checks": 831,
+          "gaps": 0,
+          "ledger": "Wall harness: at a corner of two walls, each wall split and joined back, and joined with a wall that continues it\n831 checks, 0 gaps\n\ncan be done: holds\n  Nothing is in the way, so the edit is taken.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  The walls cover what they covered: none is lost, cut short or run on.\n\nwindows stay: holds\n  Every window is where it was on the plan.\n\nthere and back: holds\n  Joined back, a wall split in two is the wall it was, outline for outline.\n"
+        },
+        "lines": {
+          "checks": 6889,
+          "gaps": 5,
+          "ledger": "Wall harness: walls said by their lines, as an assistant says them, and plans read as lines and said again\n6889 checks, 5 gaps\n\ncan be said: holds\n  A wall whose line ends in the open, or on the lines of other walls, is taken as it is said.\n\nlines join: holds\n  Walls whose lines meet at a point are joined there: their outlines touch, each other or a wall between them whose line runs through the point.\n\nlines make rooms: holds\n  Lines that close contours enclose as many rooms as there are contours; the plan is sound and nothing in it creeps.\n\nread as said: holds\n  A wall read back as a line is the line it was said by.\n\nother lines stay: holds\n  A line that is said leaves the lines of the walls that were there as they were: a wall read before is the same line after. One thing excepted: a free end that lies inside the new wall, off its line, goes on or back along itself to end on that line.\n\nnear is at: holds\n  A line said to end beside the open end of another wall’s line, where its wall would cover that end, ends at it. With its other end in the open it runs the way it was said: that end stays, or goes as far as this one did.\n\nflush is kept: holds\n  A thinner wall said on from the end of a thicker one, in line with it, its face up to half its own thickness past that wall’s face, is taken and stands flush with that face: its line is half the difference of the two thicknesses off that wall’s.\n\nany order: 5 gaps\n  The same lines said in another order are taken and enclose the same rooms.\n  - the demo of three walls, said again in order 5: the line from (14100, -100) to (14100, 2200), said 28 of 32, is refused (wallJoinMissed)\n  - the demo of three walls, said again in order 8: the line from (100, 6141.422) to (2038.478, 4202.944), said 12 of 32, is refused (wallPastEnd)\n  - the demo of three walls, said again in order 9: the line from (28100, 6000) to (28100, 8200), said 20 of 32, is refused (wallOverlap)\n  - the demo of three walls, said again in order 10: the line from (100, 6141.422) to (2038.478, 4202.944), said 25 of 32, is refused (wallPastEnd)\n  - the reference project, said again in order 11: the line from (8680, 9515) to (4010, 9515), said 27 of 33, is refused (wallOverlap)\n\none contour: holds\n  The lines of joined walls are one contour: the end of a wall that is joined to another is on that wall’s line, or a link no longer than half the thickest wall ties it there.\n\nstays sound: holds\n  A line that is taken leaves a valid plan; a line refused changes nothing.\n\nnothing creeps: holds\n  After a line is said, a wall dragged nowhere leaves the plan as it was.\n\nundo restores: holds\n  Undo gives back exactly the plan before the line was said.\n\nsaid as read: holds\n  A plan read as lines and said again, wall by wall, on an empty plan is taken whole: walls that touched are joined, to each other or to a wall that touches both, and the rooms enclose as much.\n722 random lines taken, 238 refused\n"
+        },
+        "walks": {
+          "checks": 2041,
+          "gaps": 0,
+          "ledger": "Wall harness: 8 walks of 10 edits picked at random from each plan\n2041 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n324 edits taken, 156 refused\n"
+        }
+      },
+      "speed": {
+        "walls": 196,
+        "ms": 10.924585999979172
+      },
+      "long": {
+        "checks": 37625,
+        "gaps": 0,
+        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n37625 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n5930 edits taken, 3070 refused\n"
+      },
+      "comparison": {
+        "walks": 900,
+        "counts": {
+          "same": 16,
+          "taken, now refused": 1,
+          "refused, now taken": 1,
+          "refused both ways, for another reason": 5,
+          "parted earlier": 877
+        },
+        "examples": [
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 1 | edit 1 | the end of w3 dragged to (-660, 3620)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 2 | edit 1 | w1 split 1610 mm from its start",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 3 | edit 1 | a 200 mm wall drawn from (3800, 2960) to (1700, 440)",
+            "before": "taken",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 4 | edit 3 | the start of w3 dragged to (5400, 2620)",
+            "before": "wallOverlap",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 5 | edit 2 | a 100 mm wall drawn from (4070, 40) to (3900, 3070)",
+            "before": "wallOverlap",
+            "after": "wallTooShort"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 6 | edit 2 | the start of w2 dragged to (1550, 2450)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 7 | edit 3 | a 200 mm wall drawn from (3300, 2070) to (1490, 1860)",
+            "before": "taken",
+            "after": "taken"
+          },
+          {
+            "verdict": "parted earlier",
+            "edit": "a rectangular room | walk 8 | edit 1 | the start of w2 dragged to (1570, -80)",
+            "before": "taken",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the demo of three walls | walk 54 | edit 1 | the start of demo-wall-93 dragged to (25600, -110)",
+            "before": "wallJoinMissed",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the demo of three walls | walk 75 | edit 5 | the start of demo-wall-92 dragged to (18450, -110)",
+            "before": "wallPastEnd",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "refused, now taken",
+            "edit": "the reference project | walk 82 | edit 1 | wall_5RfVvZQxcBfmHA4c made 150 mm thick",
+            "before": "hostedFit",
+            "after": "taken"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 83 | edit 1 | wall_602I0PNvyzJ5aumu deleted",
+            "before": "wallJoinMissed",
+            "after": "wallPastEnd"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 100 | edit 1 | wall_602I0PNvyzJ5aumu deleted",
+            "before": "wallJoinMissed",
+            "after": "wallPastEnd"
+          },
+          {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 102 | edit 1 | the end of wall_Z32cq79CLJwNAUNs dragged to (460, 4130)",
+            "before": "wallJoinMissed",
+            "after": "wallOverlap"
+          },
+          {
+            "verdict": "taken, now refused",
+            "edit": "the reference project | walk 110 | edit 1 | wall_pyHhwgxPBVQ30ruT split 110 mm from its start",
+            "before": "taken",
+            "after": "wallSplitTooShort"
+          }
+        ]
+      },
+      "lines": 4314
     }
   ]
 }

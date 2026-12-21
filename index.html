@@ -10,8 +10,8 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/walls-test-web/assets/index-pbuGFS25.js"></script>
-    <link rel="stylesheet" crossorigin href="/walls-test-web/assets/index-C7L3yntg.css">
+    <script type="module" crossorigin src="/walls-test-web/assets/index-BD90ksu-.js"></script>
+    <link rel="stylesheet" crossorigin href="/walls-test-web/assets/index-DBNpY0rv.css">
   </head>
   <body>
     <header class="top">
@@ -59,7 +59,39 @@
           <p class="status" id="status" aria-live="polite"></p>
         </div>
         <aside class="side">
-          <section>
+          <section id="face-panel" hidden>
+            <h2>Wall faces</h2>
+            <form id="face-form">
+              <select id="face-mode" aria-label="Face operation">
+                <option value="angle">Angled partition</option>
+                <option value="offset">Parallel partition</option>
+                <option value="clearance">Set clearance</option>
+                <option value="extend">Extend to wall</option>
+              </select>
+              <label class="field"
+                >Angle (°) <input id="face-angle" type="number" step="any" value="18" required
+              /></label>
+              <label class="field"
+                >Clear gap (mm)
+                <input id="face-clear" type="number" step="any" min="0.001" value="1500" required
+              /></label>
+              <label class="field"
+                >Free end
+                <select id="face-end">
+                  <option value="end">End</option>
+                  <option value="start">Start</option>
+                </select></label
+              >
+              <div id="face-picks" class="muted"></div>
+              <div id="face-choices" class="group"></div>
+              <p id="face-result" role="status"></p>
+              <div class="group">
+                <button type="submit" id="face-apply" disabled>Apply</button>
+                <button type="button" id="face-clear-picks">Clear picks</button>
+              </div>
+            </form>
+          </section>
+          <section id="selection-panel">
             <h2>Selection</h2>
             <div id="selection"></div>
           </section>

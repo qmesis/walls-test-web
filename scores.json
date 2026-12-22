@@ -84,7 +84,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 14.844229000038467
+        "ms": 13.798471999994945
       },
       "long": {
         "checks": 37648,
@@ -175,7 +175,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 2.4077820000238717
+        "ms": 2.2259220000123605
       },
       "long": {
         "checks": 37648,
@@ -277,7 +277,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 15.494153000065126
+        "ms": 14.03643199999351
       },
       "long": {
         "checks": 37660,
@@ -574,7 +574,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 14.823122000088915
+        "ms": 14.180987999949139
       },
       "long": {
         "checks": 37629,
@@ -683,7 +683,6 @@
           }
         ]
       },
-      "old": true,
       "lines": 3341
     },
     {
@@ -772,7 +771,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 15.422107000020333
+        "ms": 14.103407000016887
       },
       "long": {
         "checks": 37629,
@@ -881,7 +880,6 @@
           }
         ]
       },
-      "old": true,
       "lines": 3740
     },
     {
@@ -974,7 +972,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 7.599440000019968
+        "ms": 6.990503000037279
       },
       "long": {
         "checks": 37629,
@@ -1083,7 +1081,6 @@
           }
         ]
       },
-      "old": true,
       "lines": 4596
     },
     {
@@ -1177,7 +1174,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 11.026013999944553
+        "ms": 10.082070000004023
       },
       "long": {
         "checks": 37629,
@@ -1286,7 +1283,6 @@
           }
         ]
       },
-      "old": true,
       "lines": 4887
     },
     {
@@ -1374,28 +1370,28 @@
           "ledger": "Wall harness: windows and the walls that join theirs\n36 checks, 0 gaps\n\nnot where a wall joins: holds\n  A window is refused where another wall stands against its wall.\n\nright beside a wall: holds\n  A window is taken up to the face of a wall that stands on its wall.\n\nno wall in front: holds\n  A wall is refused where it would come to stand in front of a window.\n\npast a window: holds\n  A wall may go to the other side of a window, or up to it.\n"
         },
         "walks": {
-          "checks": 2079,
+          "checks": 2081,
           "gaps": 0,
-          "ledger": "Wall harness: 8 walks of 10 edits picked at random from each plan\n2079 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n359 edits taken, 121 refused\n"
+          "ledger": "Wall harness: 8 walks of 10 edits picked at random from each plan\n2081 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n360 edits taken, 120 refused\n"
         }
       },
       "speed": {
         "walls": 196,
-        "ms": 10.638404999976046
+        "ms": 10.016918999957852
       },
       "long": {
-        "checks": 38708,
+        "checks": 38713,
         "gaps": 0,
-        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n38708 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n6890 edits taken, 2110 refused\n"
+        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n38713 checks, 0 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: holds\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n6893 edits taken, 2107 refused\n"
       },
       "comparison": {
         "walks": 900,
         "counts": {
           "same": 13,
-          "taken, now refused": 5,
+          "taken, now refused": 3,
           "refused, now taken": 69,
-          "refused both ways, for another reason": 14,
-          "parted earlier": 799
+          "refused both ways, for another reason": 13,
+          "parted earlier": 802
         },
         "examples": [
           {
@@ -1453,12 +1449,6 @@
             "after": "wallOverlap"
           },
           {
-            "verdict": "refused both ways, for another reason",
-            "edit": "a rectangular room | walk 78 | edit 2 | the start of w4 dragged to (3860, -50)",
-            "before": "wallJoinMissed",
-            "after": "wallOverlap"
-          },
-          {
             "verdict": "refused, now taken",
             "edit": "a room with a slanted wall | walk 9 | edit 9 | w3 dragged 530 mm across itself",
             "before": "wallOverlap",
@@ -1507,12 +1497,6 @@
             "after": "taken"
           },
           {
-            "verdict": "taken, now refused",
-            "edit": "the demo of corner types | walk 41 | edit 2 | the start of demo-wall-63 dragged to (11550, -60)",
-            "before": "taken",
-            "after": "wallNotFound"
-          },
-          {
             "verdict": "refused, now taken",
             "edit": "the demo of corner types | walk 47 | edit 1 | a 200 mm wall drawn from (4650, -160) to (18580, 5930)",
             "before": "wallOverlap",
@@ -1523,12 +1507,6 @@
             "edit": "the demo of corner types | walk 48 | edit 2 | a 200 mm wall drawn from (12774, 8054) to (13920, -80)",
             "before": "wallPastEnd",
             "after": "taken"
-          },
-          {
-            "verdict": "taken, now refused",
-            "edit": "the demo of corner types | walk 94 | edit 3 | the start of demo-wall-67 dragged to (25480, 0)",
-            "before": "taken",
-            "after": "wallNotFound"
           },
           {
             "verdict": "refused both ways, for another reason",
@@ -1567,6 +1545,12 @@
             "after": "wallOverlap"
           },
           {
+            "verdict": "refused both ways, for another reason",
+            "edit": "the reference project | walk 83 | edit 1 | wall_602I0PNvyzJ5aumu deleted",
+            "before": "wallJoinMissed",
+            "after": "wallPastEnd"
+          },
+          {
             "verdict": "taken, now refused",
             "edit": "the reference project | walk 110 | edit 1 | wall_pyHhwgxPBVQ30ruT split 110 mm from its start",
             "before": "taken",
@@ -1574,7 +1558,6 @@
           }
         ]
       },
-      "old": true,
       "lines": 4901
     },
     {
@@ -1647,7 +1630,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.35411600000225
+        "ms": 6.317938000021968
       },
       "long": {
         "checks": 39404,
@@ -1858,7 +1841,6 @@
           }
         ]
       },
-      "old": true,
       "lines": 2566
     }
   ]

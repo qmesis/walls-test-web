@@ -79,7 +79,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 28.8872560000018
+        "ms": 14.919480000000476
       },
       "long": {
         "checks": 37648,
@@ -165,7 +165,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 4.3432990000001155
+        "ms": 2.4692360000044573
       },
       "long": {
         "checks": 37648,
@@ -262,7 +262,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 28.829489999974612
+        "ms": 15.392596999998204
       },
       "long": {
         "checks": 37660,
@@ -554,7 +554,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 29.358789000019897
+        "ms": 15.810068999999203
       },
       "long": {
         "checks": 37625,
@@ -746,7 +746,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 29.72470899997279
+        "ms": 17.047283999971114
       },
       "long": {
         "checks": 37625,
@@ -942,7 +942,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 9.146594000048935
+        "ms": 5.163796000008006
       },
       "long": {
         "checks": 37625,
@@ -1139,7 +1139,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 14.416335999965668
+        "ms": 7.644642999977805
       },
       "long": {
         "checks": 37625,
@@ -1337,7 +1337,7 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 16.523775000008754
+        "ms": 8.805760000017472
       },
       "long": {
         "checks": 38162,
@@ -1549,21 +1549,21 @@
       },
       "speed": {
         "walls": 196,
-        "ms": 6.863776999991387
+        "ms": 3.3591749999905005
       },
       "long": {
-        "checks": 39538,
-        "gaps": 53,
-        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n39538 checks, 53 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: 26 gaps\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n  - a rectangular room, walk 6, edit 6, w2 split 2670 mm from its start: the walls cover 648 cm² less\n  - a rectangular room, walk 44, edit 4, w5 split 1630 mm from its start: the walls cover 14 cm² less\n  - a rectangular room, walk 47, edit 7, w6 and w3 joined into one: the walls cover 772 cm² less\n  - a rectangular room, walk 55, edit 9, w4 split 1360 mm from its start: the walls cover 101 cm² less\n  - a rectangular room, walk 62, edit 5, w5 split 1740 mm from its start: the walls cover 38 cm² more\n  - a rectangular room, walk 65, edit 5, w4 split 240 mm from its start: the walls cover 59 cm² more\n  - a rectangular room, walk 75, edit 3, w2 split 110 mm from its start: the walls cover 363 cm² more\n  - a rectangular room, walk 78, edit 5, w1 and w4 joined into one: the walls cover 14181 cm² less\n  - a rectangular room, walk 130, edit 8, w4 split 150 mm from its start: the walls cover 300 cm² more\n  - a rectangular room, walk 144, edit 9, w10 split 3530 mm from its start: the walls cover 1996 cm² less\n  - a rectangular room, walk 149, edit 9, w4 split 2740 mm from its start: the walls cover 4 cm² more\n  - a room with a slanted wall, walk 11, edit 9, w3 split 1930 mm from its start: the walls cover 2954 cm² less\n  - a room with a slanted wall, walk 78, edit 6, w1 split 3560 mm from its start: the walls cover 5 cm² less\n  - a room with a slanted wall, walk 138, edit 9, w1 split 4680 mm from its start: the walls cover 3 cm² less\n  - a room with a slanted wall, walk 139, edit 8, w5 split 1850 mm from its start: the walls cover 99 cm² more\n  - an L-shaped room, walk 47, edit 8, w5 split 100 mm from its start: the walls cover 150 cm² more\n  - the demo of corner types, walk 72, edit 8, w4 split 620 mm from its start: the walls cover 1 cm² less\n  - the demo of corner types, walk 112, edit 4, demo-wall-68 split 140 mm from its start: the walls cover 221 cm² more\n  - the demo of corner types, walk 147, edit 6, w4 split 210 mm from its start: the walls cover 937 cm² less\n  - the demo of three walls, walk 12, edit 10, demo-wall-104 split 2510 mm from its start: the walls cover 230 cm² more\n  - the demo of three walls, walk 17, edit 10, demo-wall-95 split 2490 mm from its start: the walls cover 57 cm² more\n  - the reference project, walk 27, edit 4, wall_RdyXJVOhpWdXKfPc split 850 mm from its start: the walls cover 141 cm² more\n  - the reference project, walk 49, edit 8, wall_WtFA4s7r5O0e9Xel split 2650 mm from its start: the walls cover 413 cm² more\n  - the reference project, walk 110, edit 1, wall_pyHhwgxPBVQ30ruT split 110 mm from its start: the walls cover 132 cm² more\n  - the reference project, walk 127, edit 1, wall_nggOGEkbu3oo6QKt split 140 mm from its start: the walls cover 13 cm² less\n  - the reference project, walk 143, edit 4, wall_602I0PNvyzJ5aumu split 610 mm from its start: the walls cover 126 cm² more\n\nthickens away from its room: 27 gaps\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n  - a rectangular room, walk 27, edit 3, w5 made 80 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 34, edit 5, w6 made 250 mm thick: the face flush with w5 moved 75 mm\n  - a rectangular room, walk 55, edit 10, w7 made 80 mm thick: the face flush with w4 moved 60 mm\n  - a rectangular room, walk 67, edit 7, w6 made 200 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 73, edit 9, w8 made 100 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 76, edit 10, w6 made 250 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 126, edit 8, w5 made 250 mm thick: the face flush with w1 moved 25 mm\n  - a rectangular room, walk 147, edit 6, w6 made 300 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 3, edit 9, w7 made 300 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 15, edit 10, w10 made 300 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 40, edit 10, w6 made 80 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 86, edit 4, w5 made 250 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 112, edit 6, w5 made 80 mm thick: the face flush with w6 moved 60 mm\n  - a room with a slanted wall, walk 142, edit 4, w3 made 150 mm thick: the wall has no two faces to tell by\n  - an L-shaped room, walk 66, edit 7, w7 made 200 mm thick: the wall has no two faces to tell by\n  - an L-shaped room, walk 73, edit 6, w8 made 250 mm thick: the wall has no two faces to tell by\n  - an L-shaped room, walk 111, edit 10, w10 made 200 mm thick: the wall has no two faces to tell by\n  - the demo of corner types, walk 147, edit 9, demo-wall-59 made 250 mm thick: the face flush with w1 moved 25 mm\n  - the demo of three walls, walk 27, edit 5, demo-wall-91 made 150 mm thick: the face flush with demo-wall-93 moved 25 mm\n  - the demo of three walls, walk 30, edit 7, demo-wall-91 made 300 mm thick: the face flush with demo-wall-93 moved 50 mm\n  - the demo of three walls, walk 37, edit 1, demo-wall-93 made 300 mm thick: the face flush with demo-wall-91 moved 50 mm\n  - the demo of three walls, walk 38, edit 6, demo-wall-91 made 80 mm thick: the face flush with demo-wall-93 moved 60 mm\n  - the demo of three walls, walk 98, edit 9, demo-wall-93 made 150 mm thick: the face flush with demo-wall-91 moved 25 mm\n  - the demo of three walls, walk 108, edit 2, demo-wall-91 made 80 mm thick: the face flush with demo-wall-93 moved 60 mm\n  - the demo of three walls, walk 148, edit 8, demo-wall-93 made 150 mm thick: the face flush with demo-wall-91 moved 25 mm\n  - the reference project, walk 25, edit 5, w3 made 300 mm thick: the wall has no two faces to tell by\n  - the reference project, walk 125, edit 7, wall_QD5iSxm4sTjD41Jf made 200 mm thick: the wall has no two faces to tell by\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n7443 edits taken, 1557 refused\n"
+        "checks": 39562,
+        "gaps": 55,
+        "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n39562 checks, 55 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: 26 gaps\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n  - a rectangular room, walk 6, edit 6, w2 split 2670 mm from its start: the walls cover 648 cm² less\n  - a rectangular room, walk 44, edit 4, w5 split 1630 mm from its start: the walls cover 14 cm² less\n  - a rectangular room, walk 47, edit 7, w6 and w3 joined into one: the walls cover 772 cm² less\n  - a rectangular room, walk 55, edit 9, w4 split 1360 mm from its start: the walls cover 101 cm² less\n  - a rectangular room, walk 62, edit 5, w5 split 1740 mm from its start: the walls cover 38 cm² more\n  - a rectangular room, walk 65, edit 5, w4 split 240 mm from its start: the walls cover 59 cm² more\n  - a rectangular room, walk 75, edit 3, w2 split 110 mm from its start: the walls cover 363 cm² more\n  - a rectangular room, walk 78, edit 5, w1 and w4 joined into one: the walls cover 14181 cm² less\n  - a rectangular room, walk 130, edit 8, w4 split 150 mm from its start: the walls cover 300 cm² more\n  - a rectangular room, walk 144, edit 9, w10 split 3530 mm from its start: the walls cover 1996 cm² less\n  - a rectangular room, walk 149, edit 9, w4 split 2740 mm from its start: the walls cover 4 cm² more\n  - a room with a slanted wall, walk 11, edit 9, w3 split 1930 mm from its start: the walls cover 2954 cm² less\n  - a room with a slanted wall, walk 78, edit 6, w1 split 3560 mm from its start: the walls cover 5 cm² less\n  - a room with a slanted wall, walk 138, edit 9, w1 split 4680 mm from its start: the walls cover 3 cm² less\n  - a room with a slanted wall, walk 139, edit 8, w5 split 1850 mm from its start: the walls cover 99 cm² more\n  - an L-shaped room, walk 47, edit 8, w5 split 100 mm from its start: the walls cover 150 cm² more\n  - the demo of corner types, walk 72, edit 8, w4 split 620 mm from its start: the walls cover 1 cm² less\n  - the demo of corner types, walk 112, edit 4, demo-wall-68 split 140 mm from its start: the walls cover 221 cm² more\n  - the demo of corner types, walk 147, edit 6, w4 split 210 mm from its start: the walls cover 937 cm² less\n  - the demo of three walls, walk 12, edit 10, demo-wall-104 split 2510 mm from its start: the walls cover 230 cm² more\n  - the demo of three walls, walk 17, edit 10, demo-wall-95 split 2490 mm from its start: the walls cover 57 cm² more\n  - the reference project, walk 27, edit 4, wall_RdyXJVOhpWdXKfPc split 850 mm from its start: the walls cover 141 cm² more\n  - the reference project, walk 49, edit 8, wall_WtFA4s7r5O0e9Xel split 2650 mm from its start: the walls cover 413 cm² more\n  - the reference project, walk 110, edit 1, wall_pyHhwgxPBVQ30ruT split 110 mm from its start: the walls cover 132 cm² more\n  - the reference project, walk 127, edit 1, wall_nggOGEkbu3oo6QKt split 140 mm from its start: the walls cover 13 cm² less\n  - the reference project, walk 143, edit 4, wall_602I0PNvyzJ5aumu split 610 mm from its start: the walls cover 126 cm² more\n\nthickens away from its room: 29 gaps\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n  - a rectangular room, walk 27, edit 3, w5 made 80 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 34, edit 5, w6 made 250 mm thick: the face flush with w5 moved 75 mm\n  - a rectangular room, walk 55, edit 10, w7 made 80 mm thick: the face flush with w4 moved 60 mm\n  - a rectangular room, walk 67, edit 7, w6 made 200 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 68, edit 8, w5 made 300 mm thick: with no room beside it, the wall grew 200 mm one way and 0 mm the other\n  - a rectangular room, walk 73, edit 9, w8 made 100 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 76, edit 10, w6 made 250 mm thick: the wall has no two faces to tell by\n  - a rectangular room, walk 126, edit 8, w5 made 250 mm thick: the face flush with w1 moved 25 mm\n  - a rectangular room, walk 147, edit 6, w6 made 300 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 3, edit 9, w7 made 300 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 15, edit 10, w10 made 300 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 40, edit 10, w6 made 80 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 86, edit 4, w5 made 250 mm thick: the wall has no two faces to tell by\n  - a room with a slanted wall, walk 112, edit 6, w5 made 80 mm thick: the face flush with w6 moved 60 mm\n  - a room with a slanted wall, walk 142, edit 4, w3 made 150 mm thick: the wall has no two faces to tell by\n  - an L-shaped room, walk 66, edit 7, w7 made 200 mm thick: the wall has no two faces to tell by\n  - an L-shaped room, walk 73, edit 6, w8 made 250 mm thick: the wall has no two faces to tell by\n  - an L-shaped room, walk 111, edit 10, w10 made 200 mm thick: the wall has no two faces to tell by\n  - the demo of corner types, walk 147, edit 9, demo-wall-59 made 250 mm thick: the face flush with w1 moved 25 mm\n  - the demo of three walls, walk 27, edit 5, demo-wall-91 made 150 mm thick: the face flush with demo-wall-93 moved 25 mm\n  - the demo of three walls, walk 30, edit 7, demo-wall-91 made 300 mm thick: the face flush with demo-wall-93 moved 50 mm\n  - the demo of three walls, walk 37, edit 1, demo-wall-93 made 300 mm thick: the face flush with demo-wall-91 moved 50 mm\n  - the demo of three walls, walk 38, edit 6, demo-wall-91 made 80 mm thick: the face flush with demo-wall-93 moved 60 mm\n  - the demo of three walls, walk 98, edit 9, demo-wall-93 made 150 mm thick: the face flush with demo-wall-91 moved 25 mm\n  - the demo of three walls, walk 108, edit 2, demo-wall-91 made 80 mm thick: the face flush with demo-wall-93 moved 60 mm\n  - the demo of three walls, walk 148, edit 8, demo-wall-93 made 150 mm thick: the face flush with demo-wall-91 moved 25 mm\n  - the reference project, walk 25, edit 5, w3 made 300 mm thick: the wall has no two faces to tell by\n  - the reference project, walk 101, edit 7, wall_nggOGEkbu3oo6QKt made 100 mm thick: between two rooms, the wall grew 20 mm one way and 0 mm the other\n  - the reference project, walk 125, edit 7, wall_QD5iSxm4sTjD41Jf made 200 mm thick: the wall has no two faces to tell by\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n7455 edits taken, 1545 refused\n"
       },
       "comparison": {
         "walks": 900,
         "counts": {
           "same": 3,
-          "taken, now refused": 23,
-          "refused, now taken": 61,
-          "refused both ways, for another reason": 117,
-          "parted earlier": 696
+          "taken, now refused": 21,
+          "refused, now taken": 63,
+          "refused both ways, for another reason": 116,
+          "parted earlier": 697
         },
         "examples": [
           {
@@ -1760,7 +1760,7 @@
           }
         ]
       },
-      "lines": 2182
+      "lines": 2242
     }
   ]
 }

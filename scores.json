@@ -96,6 +96,7 @@
         "gaps": 38,
         "ledger": "Wall harness: 150 walks of 10 edits picked at random from each plan\n37802 checks, 38 gaps\n\nstarts sound: holds\n  The plan the walk starts from is sound, and nothing in it creeps.\n\nstays sound: holds\n  A taken edit leaves a valid plan; a refused edit changes nothing.\n\nnothing creeps: holds\n  After the edit, a wall dragged nowhere leaves the plan exactly as it was.\n\ntools say joins that hold: holds\n  No edit a tool plans is refused because a join it said does not hold (ADR 0028).\n\nundo restores: holds\n  Undo gives back exactly the plan before the edit.\n\nwalls kept whole: holds\n  A wall split, or walls joined, cover what they covered: none is lost, cut short or run on.\n\nthickens away from its room: 38 gaps\n  A wall made thicker or thinner keeps its face toward a room where it is. With a room on both sides or on neither, it keeps a face that is flush with the wall it continues, and otherwise grows evenly both ways. It never grows out past the wall it continues: there the flush face stays.\n  - a rectangular room, walk 67, edit 7, w6 made 200 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - a rectangular room, walk 94, edit 8, w7 made 300 mm thick: the face toward the room moved 50 mm\n  - a rectangular room, walk 102, edit 10, w7 made 300 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - a rectangular room, walk 133, edit 6, w3 made 250 mm thick: the face toward the room moved 50 mm\n  - a rectangular room, walk 137, edit 9, w6 made 150 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - a rectangular room, walk 147, edit 6, w6 made 300 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - a room with a slanted wall, walk 15, edit 10, w13 made 300 mm thick: between two rooms, the wall grew 200 mm one way and 0 mm the other\n  - a room with a slanted wall, walk 49, edit 3, w3 made 250 mm thick: the face toward the room moved 50 mm\n  - a room with a slanted wall, walk 54, edit 7, w6 made 300 mm thick: between two rooms, the wall grew 100 mm one way and 0 mm the other\n  - a room with a slanted wall, walk 60, edit 7, w1 made 300 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - a room with a slanted wall, walk 83, edit 9, w8 made 250 mm thick: with no room beside it, the wall grew 150 mm one way and 0 mm the other\n  - a room with a slanted wall, walk 118, edit 10, w1 made 100 mm thick: with no room beside it, the wall grew 200 mm one way and 0 mm the other\n  - a room with a slanted wall, walk 132, edit 9, w1 made 250 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - an L-shaped room, walk 7, edit 3, w4 made 300 mm thick: the face toward the room moved 100 mm\n  - an L-shaped room, walk 95, edit 6, w6 made 300 mm thick: the face toward the room moved 100 mm\n  - the demo of corner types, walk 50, edit 9, demo-wall-69 made 80 mm thick: with no room beside it, the wall grew 120 mm one way and 0 mm the other\n  - the demo of corner types, walk 58, edit 6, demo-wall-70 made 300 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - the demo of corner types, walk 114, edit 4, w3 made 250 mm thick: with no room beside it, the wall grew 150 mm one way and 0 mm the other\n  - the demo of corner types, walk 119, edit 7, w3 made 250 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - the demo of corner types, walk 140, edit 8, w1 made 150 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - the demo of three walls, walk 2, edit 8, w2 made 80 mm thick: with no room beside it, the wall grew 120 mm one way and 0 mm the other\n  - the demo of three walls, walk 41, edit 4, demo-wall-109 made 250 mm thick: with no room beside it, the wall grew 150 mm one way and 0 mm the other\n  - the demo of three walls, walk 44, edit 1, demo-wall-116 made 150 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - the demo of three walls, walk 46, edit 5, w1 made 250 mm thick: with no room beside it, the wall grew 150 mm one way and 0 mm the other\n  - the demo of three walls, walk 59, edit 10, demo-wall-108 made 250 mm thick: with no room beside it, the wall grew 150 mm one way and 0 mm the other\n  - the demo of three walls, walk 61, edit 1, demo-wall-116 made 300 mm thick: with no room beside it, the wall grew 200 mm one way and 0 mm the other\n  - the demo of three walls, walk 66, edit 4, demo-wall-89 made 300 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - the demo of three walls, walk 74, edit 8, demo-wall-109 made 200 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - the demo of three walls, walk 76, edit 10, demo-wall-109 made 250 mm thick: with no room beside it, the wall grew 150 mm one way and 0 mm the other\n  - the demo of three walls, walk 92, edit 5, demo-wall-114 made 100 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - the demo of three walls, walk 99, edit 9, demo-wall-116 made 150 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - the demo of three walls, walk 114, edit 8, demo-wall-108 made 300 mm thick: with no room beside it, the wall grew 200 mm one way and 0 mm the other\n  - the demo of three walls, walk 115, edit 9, demo-wall-115 made 300 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - the demo of three walls, walk 137, edit 8, demo-wall-109 made 150 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - the demo of three walls, walk 138, edit 8, demo-wall-109 made 150 mm thick: with no room beside it, the wall grew 50 mm one way and 0 mm the other\n  - the demo of three walls, walk 140, edit 7, demo-wall-108 made 250 mm thick: with no room beside it, the wall grew 150 mm one way and 0 mm the other\n  - the demo of three walls, walk 149, edit 6, demo-wall-108 made 200 mm thick: with no room beside it, the wall grew 100 mm one way and 0 mm the other\n  - the reference project, walk 19, edit 7, wall_5RfVvZQxcBfmHA4c made 150 mm thick: with no room beside it, the wall grew 200 mm one way and 0 mm the other\n\ntried out as made: holds\n  What the editor shows while a wall is dragged is what letting go leaves: every outline is where the try-out drew it.\n\nsame edits, same plan: holds\n  The same edits made again from the same plan give the same plan.\n6068 edits taken, 2932 refused\n"
       },
+      "old": true,
       "lines": 2393
     },
     {
@@ -372,6 +373,7 @@
           }
         ]
       },
+      "old": true,
       "lines": 2432
     },
     {
@@ -654,6 +656,7 @@
           }
         ]
       },
+      "old": true,
       "lines": 2537
     },
     {
@@ -890,7 +893,8 @@
           }
         ]
       },
-      "lines": 4065
+      "old": true,
+      "lines": 4070
     },
     {
       "name": "faces",
@@ -1128,7 +1132,8 @@
           }
         ]
       },
-      "lines": 4464
+      "old": true,
+      "lines": 4469
     },
     {
       "name": "polygons",
@@ -1370,7 +1375,8 @@
           }
         ]
       },
-      "lines": 6467
+      "old": true,
+      "lines": 6735
     },
     {
       "name": "subdivision",
@@ -1613,7 +1619,8 @@
           }
         ]
       },
-      "lines": 6758
+      "old": true,
+      "lines": 7026
     },
     {
       "name": "hybrid",
@@ -1933,7 +1940,8 @@
           }
         ]
       },
-      "lines": 9159
+      "old": true,
+      "lines": 9427
     },
     {
       "name": "thick",
@@ -2233,7 +2241,8 @@
           }
         ]
       },
-      "lines": 8393
+      "old": true,
+      "lines": 8425
     }
   ]
 }
